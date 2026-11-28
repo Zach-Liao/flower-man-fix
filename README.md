@@ -24,3 +24,4 @@ has capitals which it doesn't like so I just edited the chapter5.unx file and th
 
 ok cool
 
+P.S I changed the menu opening to "p" instead of "pie" just cuz its easier
