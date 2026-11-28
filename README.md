@@ -1,1 +1,26 @@
-# You know
+# deltarune-port-fixed
+
+
+
+a fixed version of mollom11's deltarune port in which the flower man song was replaced with Rakuichi Buster
+
+
+
+###### Explanation
+
+
+
+The file
+
+
+
+Flowerman\_Arrangement.ogg
+
+
+
+has capitals which it doesn't like so I just edited the chapter5.unx file and the manifest in the html files
+
+
+
+ok cool
+
