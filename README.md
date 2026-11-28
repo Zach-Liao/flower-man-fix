@@ -2,7 +2,7 @@
 
 
 
-a fixed version of mollom11's deltarune port in which the flower man song was replaced with Rakuichi Buster
+a fixed version of mollomm1's deltarune port in which the flower man song was replaced with Rakuichi Buster
 
 
 
