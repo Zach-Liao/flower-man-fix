@@ -9691,3 +9691,19 @@ Li();
   (gxc_report_status = (a) => {
     window.parent.postMessage({ type: "report_status", status: a }, "*");
   }));
+
+window.addEventListener("click", () => {
+  const canvas = document.getElementsByTagName("canvas")[0];
+  if (canvas) {
+    canvas.setAttribute("tabindex", "0"); // optional but useful
+    canvas.focus();
+    console.log("Canvas focused");
+  }
+});
+
+window.addEventListener("keydown", (e) => {
+  const keysToBlock = ["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Space"];
+  if (keysToBlock.includes(e.code)) {
+    e.preventDefault();
+  }
+});

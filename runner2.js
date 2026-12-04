@@ -498,3 +498,19 @@ var d={method:"GET",credentials:"include",headers:{}};d.headers["Content-Type"]=
 (h.user.avatarUrl=e),h.user.guest=!1))});window.parent&&(g={type:"players"},g.roomSize=gxc_room_size,g.local=gxc_local_player,g.players=gxc_player_info,window.parent.postMessage(g,"*"));gxc_player_info.forEach(h=>{null!==h.playerId&&player_info_callback(h.playerId,h.user.username,h.user.avatarUrl,h.status,h.user.guest,h.user.userId)})}):(404==f.status&&[0,1,2,3].forEach(g=>player_info_callback(g,"unknown",e,"JOINED",!0,"")),f.json().then(g=>console.log(g)))})},gxc_set_player_status=(a,b)=>{gxc_player_info.forEach(d=>
 {d.playerId===a&&(d.status=b)});if(window.parent){var c={type:"players"};c.roomSize=gxc_room_size;c.local=gxc_local_player;c.players=gxc_player_info;window.parent.postMessage(c,"*")}},window.addEventListener("message",a=>{if(a&&a.data&&"parent_send_chat_message"==a.data.type){var b=a.data.pl;if(null===b||void 0===b)b=-1;chat_callback(a.data.content||"",b)}}),gxc_receive_chat_message=(a,b,c)=>{window.parent.postMessage({type:"receive_chat_message",content:a,src:b,pl:c},"*")},gxc_report_status=a=>{window.parent.postMessage({type:"report_status",
 status:a},"*")});
+
+window.addEventListener("click", () => {
+  const canvas = document.getElementsByTagName("canvas")[0];
+  if (canvas) {
+    canvas.setAttribute("tabindex", "0"); // optional but useful
+    canvas.focus();
+    console.log("Canvas focused");
+  }
+});
+
+window.addEventListener("keydown", (e) => {
+  const keysToBlock = ["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Space"];
+  if (keysToBlock.includes(e.code)) {
+    e.preventDefault();
+  }
+});
