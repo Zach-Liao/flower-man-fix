@@ -470,6 +470,15 @@ progress[value]::-webkit-progress-value {
     align-items: center;
     justify-content: center;
 
+    /* Prevents text/element highlighting on desktop & mobile */
+  user-select: none;
+  -webkit-user-select: none; /* Safari / iOS */
+  
+  /* Prevents mobile browsers from scrolling or zooming while dragging */
+  touch-action: none;
+  
+  /* Removes the grey/blue tap highlight box on mobile */
+  -webkit-tap-highlight-color: transparent;
 }
 
 #button-zone {
