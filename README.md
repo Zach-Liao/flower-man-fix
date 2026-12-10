@@ -12,17 +12,17 @@ a fixed version of mollomm1's deltarune port
 - Fixed swatchlings not changing color due to a shader issue
 - Fixed mobile joystick from being able to be highlighted
 - Fixed a bunch of other songs that weren't able to play due to them having capitals
-  -audio_anotherhim.ogg
-  -audio_darkness.ogg
-  -audio_defeat.ogg
-  -audio_drone.ogg
-  -audio_story.ogg
-  -gallery.ogg
-  -keygen.ogg
-  -the_holy.ogg
-  -tv_game.ogg
-  -audio_intronoise.ogg
-  -flowerman_arrangement.ogg
+  - audio_anotherhim.ogg
+  - audio_darkness.ogg
+  - audio_defeat.ogg
+  - audio_drone.ogg
+  - audio_story.ogg
+  - gallery.ogg
+  - keygen.ogg
+  - the_holy.ogg
+  - tv_game.ogg
+  - audio_intronoise.ogg
+  - flowerman_arrangement.ogg
 
 ## Known bugs
 - Occasionally crashing entering the garden - suspected that the file is too large but there's not much we can do about that
